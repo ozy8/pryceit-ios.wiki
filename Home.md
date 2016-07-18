@@ -42,7 +42,7 @@ It is also something like an Instagram which allows you to save different usersâ
 
 #### Screens
 * [list the different screens used in the app]
-  * [Login]
+  * Login
   * [Home/Browse Screen]
   * [Category Screen]
   * [Saved Items Screen]
