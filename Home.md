@@ -43,17 +43,20 @@ It is also something like an Instagram which allows you to save different usersâ
 #### Screens
 * [list the different screens used in the app]
   * Login
-  * [Home/Browse Screen]
-  * [Category Screen]
-  * [Saved Items Screen]
-  * [Camera Screen]
-  * [Location Screen] 
-  * [Search Results Screen]
+  * Home/Browse Screen
+  * Category Screen
+  * Saved Items Screen
+  * Camera Screen
+  * Location Screen
+  * Search Results Screen
 
 
 #### External services
 * [list which APIs or external services will your app use?]
-iCarousel
+  * iCarousel
+  * Maps
+  * Camera
+  * Data persistence
 
 #### Views, View Controllers, and other Classes
 * Views
@@ -65,11 +68,11 @@ iCarousel
 
 #### Data models
 * [list all Parse data models your app will need]
-User
-Post
-Save/Favourite
-Like
-Follow
+  * User
+  * Post
+  * Save/Favourite
+  * Like
+  * Follow
 
 [Back to top ^](#)
 
