@@ -42,13 +42,13 @@ It is also something like an Instagram which allows you to save different usersâ
 
 #### Screens
 * [list the different screens used in the app]
-Login
-Home/Browse Screen
-Category Screen
-Saved Items Screen
-Camera Screen
-Location Screen 
-Search Results Screen
+  *Login
+  *Home/Browse Screen
+  *Category Screen
+  *Saved Items Screen
+  *Camera Screen
+  *Location Screen 
+  *Search Results Screen
 
 
 #### External services
