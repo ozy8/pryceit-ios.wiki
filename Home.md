@@ -4,7 +4,7 @@
     * [Audience](#audience)
     * [Experience](#experience)
   * [Technical](#technical)
-    * [Screens](#Screens)
+    * [Screens](#screens)
     * [External services](#external-services)
     * [Views, View Controllers, and other Classes](#Views-View-Controllers-and-other-Classes)
   * [MVP Milestones](#mvp-milestones)
